@@ -173,6 +173,10 @@ button:focus-visible,
   clip-path: inset(100%);
 }
 
+iframe {
+  border: none;
+}
+
 .header {
   position: absolute;
   top: 0;
